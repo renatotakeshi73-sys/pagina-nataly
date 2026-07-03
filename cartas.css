@@ -1,0 +1,385 @@
+/*==========================
+        GENERAL
+==========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f6efff;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+.volver{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    text-decoration:none;
+
+    color:#6d28d9;
+
+    font-weight:bold;
+
+}
+
+header{
+
+    text-align:center;
+
+    margin-top:50px;
+
+}
+
+header h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    color:#7e22ce;
+
+}
+
+header p{
+
+    color:#7e22ce;
+
+    margin-top:10px;
+
+}
+
+/*==========================
+      CONTENEDOR
+==========================*/
+
+.contenedorCartas{
+
+    position:relative;
+
+    width:700px;
+
+    height:450px;
+
+    margin:70px auto;
+
+}
+
+/*==========================
+         CARTAS
+==========================*/
+
+.carta{
+
+    position:absolute;
+
+    width:230px;
+
+    height:160px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.carta:hover{
+
+    transform:translateY(-20px) scale(1.08);
+
+}
+
+/*==========================
+      POSICIONES
+==========================*/
+
+.izquierda{
+
+    left:100px;
+
+    top:130px;
+
+    transform:rotate(-12deg);
+
+    z-index:1;
+
+}
+
+.centro{
+
+    left:235px;
+
+    top:50px;
+
+    z-index:3;
+
+}
+
+.derecha{
+
+    right:100px;
+
+    top:130px;
+
+    transform:rotate(12deg);
+
+    z-index:2;
+
+}
+
+/*==========================
+        SOBRE
+==========================*/
+
+.sobre{
+
+    position:relative;
+
+    width:230px;
+
+    height:150px;
+
+    background:#fffaf0;
+
+    border-radius:8px;
+
+    box-shadow:0 15px 25px rgba(0,0,0,.25);
+
+    overflow:hidden;
+
+}
+
+/* Solapa */
+
+.tapa{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:#f4ede1;
+
+    clip-path:polygon(0 0,50% 60%,100% 0);
+
+}
+
+/* Corazón */
+
+.corazon{
+
+    position:absolute;
+
+    left:50%;
+
+    top:60%;
+
+    transform:translate(-50%,-50%);
+
+    width:40px;
+
+    height:40px;
+
+    background:#9d4edd;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:20px;
+
+}
+
+/* Texto */
+
+.carta span{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:12px;
+
+    font-weight:bold;
+
+    color:#6d28d9;
+
+}
+
+/*==========================
+        OVERLAY
+==========================*/
+
+.overlay{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.5);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+/*==========================
+         PAPEL
+==========================*/
+
+.papel{
+
+    background:white;
+
+    width:650px;
+
+    max-width:90%;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+
+    animation:subir .5s;
+
+    position:relative;
+
+}
+
+.papel h2{
+
+    color:#7e22ce;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+}
+
+.papel p{
+
+    line-height:1.9;
+
+    color:#444;
+
+    white-space:pre-line;
+
+}
+
+/*==========================
+      BOTÓN CERRAR
+==========================*/
+
+.cerrar{
+
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#9d4edd;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+/*==========================
+       ANIMACIÓN
+==========================*/
+
+@keyframes subir{
+
+    from{
+
+        transform:translateY(50px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+/*==========================
+      RESPONSIVE
+==========================*/
+
+@media(max-width:768px){
+
+    .contenedorCartas{
+
+        width:100%;
+
+        height:600px;
+
+    }
+
+    .izquierda{
+
+        left:20px;
+
+    }
+
+    .centro{
+
+        left:50%;
+
+        transform:translateX(-50%);
+
+    }
+
+    .derecha{
+
+        right:20px;
+
+    }
+
+}

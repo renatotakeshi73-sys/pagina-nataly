@@ -1,0 +1,290 @@
+/* ===========================
+        GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f6efff;
+
+    color:#5b2c83;
+
+}
+
+.volver{
+
+    position:fixed;
+
+    top:20px;
+
+    left:20px;
+
+    text-decoration:none;
+
+    color:#7e22ce;
+
+    font-weight:bold;
+
+}
+
+header{
+
+    text-align:center;
+
+    margin-top:40px;
+    margin-bottom:70px;
+
+}
+
+header h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    color:#7e22ce;
+
+}
+
+header p{
+
+    margin-top:10px;
+
+    font-size:20px;
+
+}
+
+/* ===========================
+        TIMELINE
+=========================== */
+
+.timeline{
+
+    position:relative;
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding-bottom:80px;
+
+}
+
+/* Línea del centro */
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    width:6px;
+
+    height:100%;
+
+    background:#c084fc;
+
+    transform:translateX(-50%);
+
+}
+
+/* ===========================
+        TARJETAS
+=========================== */
+
+.momento{
+
+    width:45%;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    margin-bottom:60px;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+.momento:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* Círculo de la línea */
+
+.momento::after{
+
+    content:"❤";
+
+    position:absolute;
+
+    width:45px;
+
+    height:45px;
+
+    background:#9d4edd;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:20px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+}
+
+/* Izquierda */
+
+.izquierda{
+
+    margin-right:auto;
+
+}
+
+.izquierda::after{
+
+    right:-75px;
+
+}
+
+/* Derecha */
+
+.derecha{
+
+    margin-left:auto;
+
+}
+
+.derecha::after{
+
+    left:-75px;
+
+}
+
+/* ===========================
+        IMÁGENES
+=========================== */
+
+.momento img{
+
+    width:170px;
+
+    height:170px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+}
+
+/* ===========================
+        TEXTO
+=========================== */
+
+.fecha{
+
+    color:#9d4edd;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+}
+
+.contenido h2{
+
+    margin:10px 0;
+
+    color:#6d28d9;
+
+}
+
+.contenido p{
+
+    color:#555;
+
+    line-height:1.7;
+
+}
+
+/* ===========================
+        FOOTER
+=========================== */
+
+footer{
+
+    text-align:center;
+
+    font-size:28px;
+
+    color:#7e22ce;
+
+    margin:60px 0;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+/* ===========================
+        RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.timeline::before{
+
+left:30px;
+
+}
+
+.momento{
+
+width:90%;
+
+margin-left:60px;
+
+}
+
+.izquierda::after,
+.derecha::after{
+
+left:-53px;
+
+}
+
+}

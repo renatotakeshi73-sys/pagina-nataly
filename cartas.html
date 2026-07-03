@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cartas para Ti 💜</title>
+
+    <link rel="stylesheet" href="cartas.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<a href="index.html" class="volver">← Volver al Inicio</a>
+
+<header>
+
+    <h1>💌 Cartas para Ti 💜</h1>
+
+    <p>
+        Escoge una cartica para que veas lo que te quiero decir 💜
+    </p>
+
+</header>
+
+<!-- CARTAS -->
+
+<div class="contenedorCartas">
+
+    <!-- Carta Izquierda -->
+
+    <div class="carta izquierda" onclick="abrirCarta(1)">
+
+        <div class="sobre">
+
+            <div class="tapa"></div>
+
+            <div class="corazon">♥</div>
+
+        </div>
+
+        <span>Carta 1</span>
+
+    </div>
+
+
+    <!-- Carta Centro -->
+
+    <div class="carta centro" onclick="abrirCarta(2)">
+
+        <div class="sobre">
+
+            <div class="tapa"></div>
+
+            <div class="corazon">♥</div>
+
+        </div>
+
+        <span>Carta 2</span>
+
+    </div>
+
+
+    <!-- Carta Derecha -->
+
+    <div class="carta derecha" onclick="abrirCarta(3)">
+
+        <div class="sobre">
+
+            <div class="tapa"></div>
+
+            <div class="corazon">♥</div>
+
+        </div>
+
+        <span>Carta 3</span>
+
+    </div>
+
+</div>
+
+
+<!-- ====================== -->
+<!-- CARTA ABIERTA -->
+<!-- ====================== -->
+
+<div class="overlay" id="overlay">
+
+    <div class="papel">
+
+        <button class="cerrar" onclick="cerrarCarta()">
+
+            ✖
+
+        </button>
+
+        <h2 id="tituloCarta">
+
+            Carta
+
+        </h2>
+
+        <p id="contenidoCarta">
+
+            ESCRIBE AQUÍ TU CARTA.
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="cartas.js"></script>
+
+</body>
+
+</html>

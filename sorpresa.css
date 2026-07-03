@@ -1,0 +1,42 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#f6efff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+
+.volver{
+position:absolute;
+top:20px;
+left:20px;
+text-decoration:none;
+color:#7e22ce;
+font-weight:bold;
+}
+
+.contenedor h1{
+font-family:'Great Vibes',cursive;
+font-size:70px;
+color:#7e22ce;
+}
+
+.contenedor p{
+font-size:25px;
+color:#6d28d9;
+margin-top:10px;
+}
+
+.contenedor span{
+display:block;
+margin-top:10px;
+color:#555;
+}

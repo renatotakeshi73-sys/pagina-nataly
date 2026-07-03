@@ -1,0 +1,207 @@
+/* =======================
+   CONFIGURACIÓN GENERAL
+======================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f6efff;
+
+    color:#5a2d82;
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+/* =======================
+   BOTÓN VOLVER
+======================= */
+
+.volver{
+
+    text-decoration:none;
+
+    color:#6b21a8;
+
+    font-weight:bold;
+
+    font-size:18px;
+
+}
+
+.volver:hover{
+
+    color:#9333ea;
+
+}
+
+/* =======================
+   TÍTULO
+======================= */
+
+header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+header h1{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:70px;
+
+    color:#7e22ce;
+
+}
+
+header p{
+
+    margin-top:10px;
+
+    font-size:20px;
+
+    color:#6d28d9;
+
+}
+
+/* =======================
+   GALERÍA
+======================= */
+
+.galeria{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:40px;
+
+}
+
+/* =======================
+   POLAROID
+======================= */
+
+.polaroid{
+
+    background:white;
+
+    padding:15px 15px 55px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.polaroid img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+}
+
+/* Diferentes inclinaciones */
+
+.polaroid:nth-child(1){transform:rotate(-4deg);}
+.polaroid:nth-child(2){transform:rotate(3deg);}
+.polaroid:nth-child(3){transform:rotate(-2deg);}
+.polaroid:nth-child(4){transform:rotate(4deg);}
+.polaroid:nth-child(5){transform:rotate(-3deg);}
+.polaroid:nth-child(6){transform:rotate(2deg);}
+.polaroid:nth-child(7){transform:rotate(-5deg);}
+.polaroid:nth-child(8){transform:rotate(3deg);}
+.polaroid:nth-child(9){transform:rotate(-2deg);}
+.polaroid:nth-child(10){transform:rotate(4deg);}
+.polaroid:nth-child(11){transform:rotate(-3deg);}
+.polaroid:nth-child(12){transform:rotate(2deg);}
+
+/* Efecto al pasar el mouse */
+
+.polaroid:hover{
+
+    transform:scale(1.08) rotate(0deg);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+    z-index:100;
+
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer{
+
+    text-align:center;
+
+    margin-top:70px;
+
+    font-size:20px;
+
+    color:#7e22ce;
+
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:1000px){
+
+    .galeria{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .galeria{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .galeria{
+
+        grid-template-columns:1fr;
+
+    }
+
+    header h1{
+
+        font-size:50px;
+
+    }
+
+}
